@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu - Experiment 7</title>
+
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 20px;
+        }
+
+        /* Outer container box */
+        .container {
+            border: 1px solid #333333;
+            padding: 10px;
+        }
+
+        /* 1. BLOCK: Full-width header section */
+        .header {
+            display: block;
+            background-color: #d3d3d3;
+            text-align: center;
+            padding: 12px;
+            margin-bottom: 12px;
+            font-size: 18px;
+        }
+
+        /* 2. INLINE: Styling a word inside a line */
+        .highlight {
+            display: inline;
+            color: red;
+        }
+
+        /* 3. INLINE-BLOCK: First navigation row */
+        .nav-inline-block {
+            margin-bottom: 10px;
+        }
+
+        .nav-inline-block a {
+            display: inline-block;
+            background-color: #add8e6;
+            color: #000080;
+            text-decoration: none;
+            padding: 6px 10px;
+            margin-right: 6px;
+        }
+
+        /* 4. FLOAT: Second navigation row */
+        .nav-float a {
+            float: left;
+            background-color: #90ee90;
+            color: #006400;
+            text-decoration: none;
+            padding: 6px 10px;
+            margin-right: 6px;
+        }
+
+        /* 5. CLEAR: Prevents layout collapse */
+        .clear {
+            clear: both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Block header with inline span -->
+        <header class="header">
+            My <span class="highlight">Website</span> Navigation
+        </header>
+
+        <!-- Row 1: inline-block links -->
+        <nav class="nav-inline-block">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <!-- Row 2: float left links -->
+        <nav class="nav-float">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </nav>
+
+        <!-- Clear float -->
+        <div class="clear"></div>
+
+    </div>
+    <hr>
+ <footer>
+    Name : Priyanshu Shakya<br>
+    Admission No. : 2026B01010760<br>
+    Section : CSE 11
+    </footer>
+</body>
+</html>
