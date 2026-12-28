@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Experiment 10</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Times New Roman", serif;
+            background-color: #1b617c;
+            color: #111111;
+        }
+
+        /* Navbar Container */
+        .navbar {
+            background-color: #5a1515;
+            color: #ffffff;
+            padding: 0.9rem 1.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Logo */
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #7c2f2f;
+            text-decoration: none;
+        }
+
+        /* Center Navigation Links */
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            color: #794c11;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover {
+            color: #cccccc;
+        }
+
+        /* Right Actions (Cart & Login) */
+        .nav-actions {
+            display: flex;
+            gap: 1.2rem;
+            align-items: center;
+        }
+
+        .nav-actions a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .nav-actions a:hover {
+            color: #cccccc;
+        }
+
+        /* Main Content */
+        .hero {
+            padding: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 1.5rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            color: #333333;
+        }
+
+        /* Responsive Media Query for Smaller Screens (<= 768px) */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">ShopEase</a>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="#">Cart &#128722;</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <main class="hero">
+        <h1>Welcome to ShopEase!</h1>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </main>
+    <footer>
+    Name : Priyanshu Shakya<br>
+    Admission No. : 2026B01010760<br>
+    Section : CSE 11
+    </footer>
+    
+
+</body>
+</html>
